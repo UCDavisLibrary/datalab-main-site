@@ -13,6 +13,5 @@ fi
 cork-kube build gcb \
   --project datalab-main-site \
   --version $VERSION \
-  --notify "start,stop,error" \
   --high-cpu \
   --depth ALL
